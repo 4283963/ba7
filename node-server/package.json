@@ -1,0 +1,16 @@
+{
+  "name": "cold-storage-monitor-node",
+  "version": "1.0.0",
+  "description": "Node.js service for receiving cold storage temperature data",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5",
+    "axios": "^1.5.0"
+  }
+}

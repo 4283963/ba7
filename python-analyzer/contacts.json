@@ -1,0 +1,44 @@
+{
+  "CS-001": {
+    "name": "张建国",
+    "phone": "13800138001",
+    "position": "冷库主管",
+    "backup_name": "李海峰",
+    "backup_phone": "13900139001"
+  },
+  "CS-002": {
+    "name": "王淑芬",
+    "phone": "13800138002",
+    "position": "质量管理员",
+    "backup_name": "赵大勇",
+    "backup_phone": "13900139002"
+  },
+  "CS-003": {
+    "name": "刘海洋",
+    "phone": "13800138003",
+    "position": "运维工程师",
+    "backup_name": "陈美玲",
+    "backup_phone": "13900139003"
+  },
+  "CS-004": {
+    "name": "孙志强",
+    "phone": "13800138004",
+    "position": "安全主任",
+    "backup_name": "周丽娟",
+    "backup_phone": "13900139004"
+  },
+  "CS-005": {
+    "name": "吴明辉",
+    "phone": "13800138005",
+    "position": "冷库班长",
+    "backup_name": "郑晓东",
+    "backup_phone": "13900139005"
+  },
+  "CS-006": {
+    "name": "黄丽华",
+    "phone": "13800138006",
+    "position": "质检员",
+    "backup_name": "林伟雄",
+    "backup_phone": "13900139006"
+  }
+}
